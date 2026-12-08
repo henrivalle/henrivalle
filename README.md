@@ -22,6 +22,7 @@ I hold a PhD in Computer Science and a graduate specialization in Generative Art
 
 ## Selected research and teaching
 
+- **PcBuild**, a coauthored article with Davi Montandon de Siqueira, Ana Laura Teodoro Gonçalves and Kayki Gabriel Figueiredo Ricardo on software that simulates PC assembly and suggests compatible hardware for a given need and budget. Revista Ada Lovelace, 2026. [Paper](https://anais.unievangelica.edu.br/index.php/adalovelace/article/view/12694)
 - **Ambiente Virtual de Correção de Avaliação (VACA)**, a coauthored article with Gabriel Fernandes Carvalho on grading multiple-choice exams with optical mark recognition and computer vision. Revista Ada Lovelace, 2025. [Paper](https://anais.unievangelica.edu.br/index.php/adalovelace/article/view/15686)
 - **Project-based learning in undergraduate Artificial Intelligence**, a coauthored report on teaching practice. [University proceedings](https://anais-editora.unievangelica.edu.br/index.php/CIPEEX/pt_BR/article/view/15081)
 - **University teaching with real projects**, a coauthored report on software engineering students developing solutions with community organizations. [University proceedings](https://anais.unievangelica.edu.br/index.php/praticasdocentes/pt_BR/article/view/12246)
