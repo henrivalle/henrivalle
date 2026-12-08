@@ -22,6 +22,7 @@ I hold a PhD in Computer Science and a graduate specialization in Generative Art
 
 ## Selected research and teaching
 
+- **Ambiente Virtual de Correção de Avaliação (VACA)**, a coauthored article with Gabriel Fernandes Carvalho on grading multiple-choice exams with optical mark recognition and computer vision. Revista Ada Lovelace, 2025. [Paper](https://anais.unievangelica.edu.br/index.php/adalovelace/article/view/15686)
 - **Project-based learning in undergraduate Artificial Intelligence**, a coauthored report on teaching practice. [University proceedings](https://anais-editora.unievangelica.edu.br/index.php/CIPEEX/pt_BR/article/view/15081)
 - **University teaching with real projects**, a coauthored report on software engineering students developing solutions with community organizations. [University proceedings](https://anais.unievangelica.edu.br/index.php/praticasdocentes/pt_BR/article/view/12246)
 - **Network slice admission under communication and compute constraints**, PhD research at UFG, 2023. [UFG](https://inf.ufg.br/e/34130-11-defesa-de-tese-de-doutorado-controle-de-admissao-para-network-slicing-considerando-recursos-de-comunicacao-e-computacao-henrique-valle-de-lima)
